@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-08 10:00:10 UTC",
-  "total_entries": 52,
+  "updated_at": "2026-12-09 01:39:55 UTC",
+  "total_entries": 56,
   "entries": [
     {
       "journal_id": "SWAP_20261104_224826_LONG",
@@ -2608,18 +2608,18 @@
       "symbol": "BTC/USDT",
       "market_type": "SWAP",
       "side": "LONG",
-      "status": "OPEN",
+      "status": "CLOSED",
       "entry_time": "2026-12-08 09:59:49 UTC",
-      "exit_time": "",
+      "exit_time": "2026-12-08 12:02:02 UTC",
       "entry_price": 47521.2,
-      "exit_price": 0.0,
+      "exit_price": 47711.1,
       "amount_btc": 0.0189,
       "margin_used": 299.38356,
       "leverage": 3,
       "notional_value": 898.15068,
-      "pnl_usdt": 0.0,
-      "pnl_pct": 0.0,
-      "realized_r_multiple": 0.0,
+      "pnl_usdt": 3.5891100000000273,
+      "pnl_pct": 1.1988333627938779,
+      "realized_r_multiple": 1.0,
       "liquidation_price": 33264.84,
       "snapshot": {
         "price": 47521.2,
@@ -2631,25 +2631,229 @@
         "bias_pct": 0.39121021315853205
       },
       "risk_plan": {
-        "stop_loss_price": 46336.32348646117,
+        "stop_loss_price": 47647.9,
+        "stop_loss_pct": 0.0,
+        "take_profit_type": "TRAILING",
+        "trailing_pullback_pct": 0.99,
+        "planned_rr_ratio": 2.0,
+        "max_loss_usdt": 0.0
+      },
+      "trajectory": {
+        "highest_price": 47961.2,
+        "lowest_price": 47247.3,
+        "mfe_pct": 2.777707633645615,
+        "mae_pct": -1.7291230019443586,
+        "duration_seconds": 7333,
+        "updates_count": 1422
+      },
+      "review": {
+        "thesis": "BTC/USDT LONG：雙均線順勢回踩多頭動量確認 (RSI=54.4, Bias=+0.38%, 價穩EMA21>=EMA50)",
+        "exit_reason": "平倉原因：保本動態階梯鎖利觸發 (最高浮盈曾達 +2.78%，回落守住 +1.20% 鎖利底線) ｜ 盈虧：$+3.59 (+1.20%)",
+        "strategy_evaluation": "Ollama EXECUTE: 指標處於健康順勢區間 (RSI=54.4, 乖離=+0.4%)，核准開多",
+        "pedagogical_takeaway": "1. **【順勢與時機】**：本筆交易在指標未過度超買前確認趨勢進場，驗證了「順應主要均線方向、不預測逆勢摸頂摸底」的勝率優勢。\n2. **【鎖定利潤與回撤容忍】**：在真實人工交易中，面對浮盈時常有「過早平倉怕獲利溜走」或「捨不得走結果抱上去又抱下來」的心理。量化追蹤停利透過明確的回撤趴數（例如 1.2%）解決了這個人性弱點。\n3. **【複利累積要訣】**：獲利的關鍵不在於單筆暴利，而是每一筆正 R 值的穩定積累。保持這類高盈虧比機會的執行一致性。",
+        "quality_score": 4
+      }
+    },
+    {
+      "journal_id": "SWAP_3X_20261208_125534_LONG",
+      "symbol": "BTC/USDT",
+      "market_type": "SWAP",
+      "side": "LONG",
+      "status": "CLOSED",
+      "entry_time": "2026-12-08 12:55:34 UTC",
+      "exit_time": "2026-12-08 14:46:33 UTC",
+      "entry_price": 47624.9,
+      "exit_price": 46899.0,
+      "amount_btc": 0.0189,
+      "margin_used": 300.03687,
+      "leverage": 3,
+      "notional_value": 900.1106100000001,
+      "pnl_usdt": -13.719510000000028,
+      "pnl_pct": -4.572608026473556,
+      "realized_r_multiple": -1.0161351169941235,
+      "liquidation_price": 33337.43,
+      "snapshot": {
+        "price": 47624.9,
+        "rsi": 55.022162838888995,
+        "ema21": 47418.83457382883,
+        "atr": 559.2251489636362,
+        "bid": 47624.9,
+        "ask": 47624.9,
+        "bias_pct": 0.4345645101216775
+      },
+      "risk_plan": {
+        "stop_loss_price": 46496.749702072724,
         "stop_loss_pct": 4.5,
         "take_profit_type": "TRAILING",
         "trailing_pullback_pct": 0.99,
         "planned_rr_ratio": 2.0,
-        "max_loss_usdt": 13.4722602
+        "max_loss_usdt": 13.50165915
       },
       "trajectory": {
-        "highest_price": 47531.3,
-        "lowest_price": 47501.3,
-        "mfe_pct": 0.06376101613599292,
-        "mae_pct": -0.12562814070348086,
-        "duration_seconds": 21,
-        "updates_count": 6
+        "highest_price": 47758.6,
+        "lowest_price": 46917.6,
+        "mfe_pct": 0.8422064928220139,
+        "mae_pct": -4.455442426125847,
+        "duration_seconds": 6659,
+        "updates_count": 1291
       },
       "review": {
-        "thesis": "RSI 處於 54.4 動能健康區間，且市價 ($47,521.20) 穩定收在 EMA21 ($47,336.02) 之上 (乖離率 +0.39%)，顯示多頭動能延續。\n【系統觸發信號】：雙均線順勢回踩多頭動量確認 (RSI=54.4, Bias=+0.38%, 價穩EMA21>=EMA50)\n【交易架構】：SWAP 市場，採取嚴格預設止損保護，依據 ATR 波動度 ($589.54) 預留正常價格呼吸空間。",
+        "thesis": "BTC/USDT LONG：雙均線順勢回踩多頭動量確認 (RSI=55.0, Bias=+0.41%, 價穩EMA21>=EMA50)",
+        "exit_reason": "平倉原因：自適應保證金停損觸發 (虧損達 -4.55%, 截斷風險) ｜ 盈虧：$-13.72 (-4.57%)",
+        "strategy_evaluation": "Ollama EXECUTE: 指標處於健康順勢區間 (RSI=55.0, 乖離=+0.4%)，核准開多",
+        "pedagogical_takeaway": "1. **【停損是做生意的必要成本】**：金融交易沒有百分之百勝率。嚴格接受一筆小虧損，是為了保留本金參與下一筆具備統計優勢的交易。\n2. **【避免凹單與報復性交易】**：量化系統在止損觸發後即刻冷靜進入觀望，絕不情緒化立即追空或反向重倉。這是一般人工主觀交易者最常虧損的盲點，值得深切借鑑。\n3. **【進場過濾機制精進】**：可檢視進場當下的成交量能是否背離，未來可加入多週期共振確認以進一步提升過濾假突破之能力。",
+        "quality_score": 3
+      }
+    },
+    {
+      "journal_id": "SWAP_3X_20261208_150134_LONG",
+      "symbol": "BTC/USDT",
+      "market_type": "SWAP",
+      "side": "LONG",
+      "status": "CLOSED",
+      "entry_time": "2026-12-08 15:01:34 UTC",
+      "exit_time": "2026-12-08 18:07:09 UTC",
+      "entry_price": 46772.2,
+      "exit_price": 47401.4,
+      "amount_btc": 0.0192,
+      "margin_used": 299.34207999999995,
+      "leverage": 3,
+      "notional_value": 898.0262399999999,
+      "pnl_usdt": 12.080640000000082,
+      "pnl_pct": 4.035730626312239,
+      "realized_r_multiple": 1.0,
+      "liquidation_price": 32740.539999999997,
+      "snapshot": {
+        "price": 46772.2,
+        "rsi": 42.33643773315149,
+        "ema21": 47312.089650006754,
+        "atr": 558.3015064659529,
+        "bid": 46772.2,
+        "ask": 46772.2,
+        "bias_pct": -1.141124084775401
+      },
+      "risk_plan": {
+        "stop_loss_price": 46896.9,
+        "stop_loss_pct": 0.0,
+        "take_profit_type": "TRAILING",
+        "trailing_pullback_pct": 0.99,
+        "planned_rr_ratio": 2.0,
+        "max_loss_usdt": 0.0
+      },
+      "trajectory": {
+        "highest_price": 47558.8,
+        "lowest_price": 46183.1,
+        "mfe_pct": 5.04530468953784,
+        "mae_pct": -3.7785265606492655,
+        "duration_seconds": 11135,
+        "updates_count": 2158
+      },
+      "review": {
+        "thesis": "BTC/USDT LONG：斐波那契黃金口袋支撐回踩確認 (RSI=42.3, 48h 0.5~0.65 結構區止跌)",
+        "exit_reason": "平倉原因：動態移動停利 (最高獲利 +5.05% 回撤 1.00%, 鎖定 +4.04%) ｜ 盈虧：$+12.08 (+4.04%)",
+        "strategy_evaluation": "Ollama EXECUTE: 指標處於健康順勢區間 (RSI=42.3, 乖離=-1.1%)，核准開多",
+        "pedagogical_takeaway": "1. **【順勢與時機】**：本筆交易在指標未過度超買前確認趨勢進場，驗證了「順應主要均線方向、不預測逆勢摸頂摸底」的勝率優勢。\n2. **【鎖定利潤與回撤容忍】**：在真實人工交易中，面對浮盈時常有「過早平倉怕獲利溜走」或「捨不得走結果抱上去又抱下來」的心理。量化追蹤停利透過明確的回撤趴數（例如 1.2%）解決了這個人性弱點。\n3. **【複利累積要訣】**：獲利的關鍵不在於單筆暴利，而是每一筆正 R 值的穩定積累。保持這類高盈虧比機會的執行一致性。",
+        "quality_score": 4
+      }
+    },
+    {
+      "journal_id": "SWAP_3X_20261208_182304_LONG",
+      "symbol": "BTC/USDT",
+      "market_type": "SWAP",
+      "side": "LONG",
+      "status": "CLOSED",
+      "entry_time": "2026-12-08 18:23:04 UTC",
+      "exit_time": "2026-12-08 19:23:36 UTC",
+      "entry_price": 47388.6,
+      "exit_price": 47567.7,
+      "amount_btc": 0.0189,
+      "margin_used": 298.54818,
+      "leverage": 3,
+      "notional_value": 895.64454,
+      "pnl_usdt": 3.3849899999999726,
+      "pnl_pct": 1.1338169939605636,
+      "realized_r_multiple": 1.0,
+      "liquidation_price": 33172.02,
+      "snapshot": {
+        "price": 47388.6,
+        "rsi": 52.90223412889517,
+        "ema21": 47178.13911623572,
+        "atr": 616.8188133321207,
+        "bid": 47388.6,
+        "ask": 47388.6,
+        "bias_pct": 0.44609831525095833
+      },
+      "risk_plan": {
+        "stop_loss_price": 47515.0,
+        "stop_loss_pct": 0.0,
+        "take_profit_type": "TRAILING",
+        "trailing_pullback_pct": 0.99,
+        "planned_rr_ratio": 2.0,
+        "max_loss_usdt": 0.0
+      },
+      "trajectory": {
+        "highest_price": 47780.0,
+        "lowest_price": 47276.2,
+        "mfe_pct": 2.477811119129927,
+        "mae_pct": -0.7115635405983809,
+        "duration_seconds": 3632,
+        "updates_count": 705
+      },
+      "review": {
+        "thesis": "BTC/USDT LONG：雙均線順勢回踩多頭動量確認 (RSI=52.9, Bias=+0.45%, 價穩EMA21>=EMA50)",
+        "exit_reason": "平倉原因：保本動態階梯鎖利觸發 (最高浮盈曾達 +2.48%，回落守住 +1.15% 鎖利底線) ｜ 盈虧：$+3.38 (+1.13%)",
+        "strategy_evaluation": "Ollama EXECUTE: 指標處於健康順勢區間 (RSI=52.9, 乖離=+0.4%)，核准開多",
+        "pedagogical_takeaway": "1. **【順勢與時機】**：本筆交易在指標未過度超買前確認趨勢進場，驗證了「順應主要均線方向、不預測逆勢摸頂摸底」的勝率優勢。\n2. **【鎖定利潤與回撤容忍】**：在真實人工交易中，面對浮盈時常有「過早平倉怕獲利溜走」或「捨不得走結果抱上去又抱下來」的心理。量化追蹤停利透過明確的回撤趴數（例如 1.2%）解決了這個人性弱點。\n3. **【複利累積要訣】**：獲利的關鍵不在於單筆暴利，而是每一筆正 R 值的穩定積累。保持這類高盈虧比機會的執行一致性。",
+        "quality_score": 4
+      }
+    },
+    {
+      "journal_id": "SWAP_3X_20261209_013549_LONG",
+      "symbol": "BTC/USDT",
+      "market_type": "SWAP",
+      "side": "LONG",
+      "status": "OPEN",
+      "entry_time": "2026-12-09 01:35:49 UTC",
+      "exit_time": "",
+      "entry_price": 47483.7,
+      "exit_price": 0.0,
+      "amount_btc": 0.0189,
+      "margin_used": 299.14731,
+      "leverage": 3,
+      "notional_value": 897.44193,
+      "pnl_usdt": 0.0,
+      "pnl_pct": 0.0,
+      "realized_r_multiple": 0.0,
+      "liquidation_price": 33238.59,
+      "snapshot": {
+        "price": 47483.7,
+        "rsi": 53.18405606126186,
+        "ema21": 47320.674312736155,
+        "atr": 500.86512885507324,
+        "bid": 47483.7,
+        "ask": 47483.7,
+        "bias_pct": 0.34451260391267147
+      },
+      "risk_plan": {
+        "stop_loss_price": 46481.66974228986,
+        "stop_loss_pct": 4.5,
+        "take_profit_type": "TRAILING",
+        "trailing_pullback_pct": 0.99,
+        "planned_rr_ratio": 2.0,
+        "max_loss_usdt": 13.46162895
+      },
+      "trajectory": {
+        "highest_price": 47484.8,
+        "lowest_price": 47347.5,
+        "mfe_pct": 0.006949753283795203,
+        "mae_pct": -0.8605058156798886,
+        "duration_seconds": 246,
+        "updates_count": 49
+      },
+      "review": {
+        "thesis": "RSI 處於 53.2 動能健康區間，且市價 ($47,483.70) 穩定收在 EMA21 ($47,320.67) 之上 (乖離率 +0.34%)，顯示多頭動能延續。\n【系統觸發信號】：雙均線順勢回踩多頭動量確認 (RSI=53.2, Bias=+0.34%, 價穩EMA21>=EMA50)\n【交易架構】：SWAP 市場，採取嚴格預設止損保護，依據 ATR 波動度 ($500.87) 預留正常價格呼吸空間。",
         "exit_reason": "持倉中，持續依據風控計畫動態監控中",
-        "strategy_evaluation": "Ollama EXECUTE: 指標處於健康順勢區間 (RSI=54.4, 乖離=+0.4%)，核准開多",
+        "strategy_evaluation": "Ollama EXECUTE: 指標處於健康順勢區間 (RSI=53.2, 乖離=+0.3%)，核准開多",
         "pedagogical_takeaway": "耐心持有，嚴格遵守預設止損與追蹤停利邏輯，不受短線雜訊干擾情緒",
         "quality_score": 3
       }
