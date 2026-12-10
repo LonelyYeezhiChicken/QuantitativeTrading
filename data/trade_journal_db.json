@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-09 07:09:04 UTC",
-  "total_entries": 56,
+  "updated_at": "2026-12-09 20:46:37 UTC",
+  "total_entries": 58,
   "entries": [
     {
       "journal_id": "SWAP_20261104_224826_LONG",
@@ -2854,6 +2854,108 @@
         "thesis": "BTC/USDT LONG：雙均線順勢回踩多頭動量確認 (RSI=53.2, Bias=+0.34%, 價穩EMA21>=EMA50)",
         "exit_reason": "平倉原因：動態移動停利 (最高獲利 +6.81% 回撤 1.02%, 鎖定 +5.79%) ｜ 盈虧：$+17.28 (+5.78%)",
         "strategy_evaluation": "Ollama EXECUTE: 指標處於健康順勢區間 (RSI=53.2, 乖離=+0.3%)，核准開多",
+        "pedagogical_takeaway": "1. **【順勢與時機】**：本筆交易在指標未過度超買前確認趨勢進場，驗證了「順應主要均線方向、不預測逆勢摸頂摸底」的勝率優勢。\n2. **【鎖定利潤與回撤容忍】**：在真實人工交易中，面對浮盈時常有「過早平倉怕獲利溜走」或「捨不得走結果抱上去又抱下來」的心理。量化追蹤停利透過明確的回撤趴數（例如 1.2%）解決了這個人性弱點。\n3. **【複利累積要訣】**：獲利的關鍵不在於單筆暴利，而是每一筆正 R 值的穩定積累。保持這類高盈虧比機會的執行一致性。",
+        "quality_score": 4
+      }
+    },
+    {
+      "journal_id": "SWAP_3X_20261209_193602_LONG",
+      "symbol": "BTC/USDT",
+      "market_type": "SWAP",
+      "side": "LONG",
+      "status": "CLOSED",
+      "entry_time": "2026-12-09 19:36:02 UTC",
+      "exit_time": "2026-12-09 19:39:51 UTC",
+      "entry_price": 49264.5,
+      "exit_price": 49850.0,
+      "amount_btc": 0.0186,
+      "margin_used": 305.43989999999997,
+      "leverage": 3,
+      "notional_value": 916.3196999999999,
+      "pnl_usdt": 10.8903,
+      "pnl_pct": 3.565447736199495,
+      "realized_r_multiple": 1.0,
+      "liquidation_price": 34485.149999999994,
+      "snapshot": {
+        "price": 49264.5,
+        "rsi": 54.44831733503306,
+        "ema21": 49095.713117509804,
+        "atr": 683.4519093587766,
+        "bid": 49264.5,
+        "ask": 49264.5,
+        "bias_pct": 0.34379148763193934
+      },
+      "risk_plan": {
+        "stop_loss_price": 49395.9,
+        "stop_loss_pct": 0.0,
+        "take_profit_type": "TRAILING",
+        "trailing_pullback_pct": 0.99,
+        "planned_rr_ratio": 2.0,
+        "max_loss_usdt": 0.0
+      },
+      "trajectory": {
+        "highest_price": 50025.0,
+        "lowest_price": 49110.5,
+        "mfe_pct": 4.631123831562281,
+        "mae_pct": -0.9377949639192522,
+        "duration_seconds": 229,
+        "updates_count": 46
+      },
+      "review": {
+        "thesis": "BTC/USDT LONG：雙均線順勢回踩多頭動量確認 (RSI=54.4, Bias=+0.33%, 價穩EMA21>=EMA50)",
+        "exit_reason": "平倉原因：動態移動停利 (最高獲利 +4.63% 回撤 1.04%, 鎖定 +3.59%) ｜ 盈虧：$+10.89 (+3.57%)",
+        "strategy_evaluation": "Ollama EXECUTE: 指標處於健康順勢區間 (RSI=54.4, 乖離=+0.3%)，核准開多",
+        "pedagogical_takeaway": "1. **【順勢與時機】**：本筆交易在指標未過度超買前確認趨勢進場，驗證了「順應主要均線方向、不預測逆勢摸頂摸底」的勝率優勢。\n2. **【鎖定利潤與回撤容忍】**：在真實人工交易中，面對浮盈時常有「過早平倉怕獲利溜走」或「捨不得走結果抱上去又抱下來」的心理。量化追蹤停利透過明確的回撤趴數（例如 1.2%）解決了這個人性弱點。\n3. **【複利累積要訣】**：獲利的關鍵不在於單筆暴利，而是每一筆正 R 值的穩定積累。保持這類高盈虧比機會的執行一致性。",
+        "quality_score": 4
+      }
+    },
+    {
+      "journal_id": "SWAP_3X_20261209_202102_LONG",
+      "symbol": "BTC/USDT",
+      "market_type": "SWAP",
+      "side": "LONG",
+      "status": "CLOSED",
+      "entry_time": "2026-12-09 20:21:02 UTC",
+      "exit_time": "2026-12-09 20:46:37 UTC",
+      "entry_price": 49318.8,
+      "exit_price": 49920.0,
+      "amount_btc": 0.019,
+      "margin_used": 312.35240000000005,
+      "leverage": 3,
+      "notional_value": 937.0572000000002,
+      "pnl_usdt": 11.422799999999944,
+      "pnl_pct": 3.6570232852380653,
+      "realized_r_multiple": 1.0,
+      "liquidation_price": 34523.159999999996,
+      "snapshot": {
+        "price": 49318.8,
+        "rsi": 54.37338234830474,
+        "ema21": 49168.611506229914,
+        "atr": 728.6822438488155,
+        "bid": 49318.8,
+        "ask": 49318.8,
+        "bias_pct": 0.30545604028508955
+      },
+      "risk_plan": {
+        "stop_loss_price": 49450.3,
+        "stop_loss_pct": 0.0,
+        "take_profit_type": "TRAILING",
+        "trailing_pullback_pct": 0.99,
+        "planned_rr_ratio": 2.0,
+        "max_loss_usdt": 0.0
+      },
+      "trajectory": {
+        "highest_price": 50094.1,
+        "lowest_price": 49206.9,
+        "mfe_pct": 4.716051485437575,
+        "mae_pct": -0.6806734957055004,
+        "duration_seconds": 1535,
+        "updates_count": 298
+      },
+      "review": {
+        "thesis": "BTC/USDT LONG：雙均線順勢回踩多頭動量確認 (RSI=54.4, Bias=+0.29%, 價穩EMA21>=EMA50)",
+        "exit_reason": "平倉原因：動態移動停利 (最高獲利 +4.72% 回撤 1.05%, 鎖定 +3.67%) ｜ 盈虧：$+11.42 (+3.66%)",
+        "strategy_evaluation": "Ollama EXECUTE: 指標處於健康順勢區間 (RSI=54.4, 乖離=+0.3%)，核准開多",
         "pedagogical_takeaway": "1. **【順勢與時機】**：本筆交易在指標未過度超買前確認趨勢進場，驗證了「順應主要均線方向、不預測逆勢摸頂摸底」的勝率優勢。\n2. **【鎖定利潤與回撤容忍】**：在真實人工交易中，面對浮盈時常有「過早平倉怕獲利溜走」或「捨不得走結果抱上去又抱下來」的心理。量化追蹤停利透過明確的回撤趴數（例如 1.2%）解決了這個人性弱點。\n3. **【複利累積要訣】**：獲利的關鍵不在於單筆暴利，而是每一筆正 R 值的穩定積累。保持這類高盈虧比機會的執行一致性。",
         "quality_score": 4
       }
